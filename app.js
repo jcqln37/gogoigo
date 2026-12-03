@@ -49,6 +49,12 @@
     return;
   }
 
+  if (!window.I18N) {
+    titleEl.textContent = "データが見つかりません";
+    descriptionEl.textContent = "i18n.js の読み込みに失敗している可能性があります。";
+    return;
+  }
+
   const stages = window.STAGES;
 
   let currentStageIndex = 0;
