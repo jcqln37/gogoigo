@@ -23,14 +23,17 @@
 
 | ファイル | 役割 |
 | --- | --- |
-| `index.html` | 用語編（本編） |
-| `rules.html` | ルール編（前提知識） |
+| `index.html` | 用語編（本編、日本語） |
+| `rules.html` | ルール編（前提知識、日本語） |
+| `en/index.html` | 用語編（本編、英語） |
+| `en/rules.html` | ルール編（前提知識、英語） |
 | `app.js` / `stages.js` | 用語編のロジックと問題データ |
 | `rules.js` / `rules-stages.js` | ルール編のロジックと問題データ |
 | `go-rules.js` | 囲碁のルール判定（呼吸点・石を取る・コウなど）共通ロジック |
 | `board-ui.js` | 盤面の描画・クリック処理 |
-| `i18n.js` | 日本語 / English の文言と切り替え処理 |
+| `i18n.js` | 日本語 / English の文言データ |
 | `styles.css` | 全体のスタイル |
+| `favicon.svg` | ファビコン |
 
 ## ライセンス
 
