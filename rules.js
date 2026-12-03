@@ -257,7 +257,7 @@
       ? new Set()
       : GoRules.getForbiddenMoves(state.board, state.currentPlayer, state.lastBoardHash);
 
-    const hintSource = current.hintStone || findPrimaryStone(state.board);
+    const hintSource = current.hintStone !== undefined ? current.hintStone : findPrimaryStone(state.board);
     const hintGroup =
       hintSource && state.board[hintSource.y][hintSource.x] !== EMPTY
         ? GoRules.getGroup(state.board, hintSource.x, hintSource.y)
