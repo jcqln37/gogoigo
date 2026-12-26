@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jacqueline37.github.io/gogoigo/sitemap.xml
+Sitemap: https://jcqln37.github.io/gogoigo/sitemap.xml

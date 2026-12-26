@@ -2,7 +2,7 @@
 
 囲碁の基本用語（キリ、ツギ、ハネ…など19種類）を、盤面をクリックしながら体験的に学べる、**用語学習のためのWebアプリ**です。
 
-🔗 https://jacqueline37.github.io/gogoigo/
+🔗 https://jcqln37.github.io/gogoigo/
 
 ## 特徴
 
